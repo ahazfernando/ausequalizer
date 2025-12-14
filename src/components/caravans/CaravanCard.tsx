@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { Star, ArrowRight } from "lucide-react";
 import { Caravan } from "@/data/caravans";
 import { getAverageRating, getReviewsByCaravan } from "@/data/reviews";
@@ -92,7 +92,7 @@ export function CaravanCard({ caravan }: CaravanCardProps) {
             </p>
           </div>
           <Link
-            to={`/caravans/${caravan.id}`}
+            href={`/caravans/${caravan.id}`}
             className="inline-flex items-center gap-2 text-accent font-medium hover:gap-3 transition-all"
           >
             View Details

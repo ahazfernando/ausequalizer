@@ -1,15 +1,12 @@
 {
-  "name": "template_bun_shadcn_react_vite_bun_ts",
+  "name": "ausequalizer",
   "private": true,
   "version": "0.0.0",
-  "type": "module",
-  "packageManager": "bun@1.3.4",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "build:dev": "vite build --mode development",
-    "lint": "eslint .",
-    "preview": "vite preview"
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
   },
   "dependencies": {
     "@fontsource/dm-sans": "^5.2.8",
@@ -50,13 +47,13 @@
     "embla-carousel-react": "^8.6.0",
     "input-otp": "^1.4.2",
     "lucide-react": "^0.556.0",
+    "next": "^15.1.6",
     "next-themes": "^0.4.6",
     "react": "^19.2.3",
     "react-day-picker": "^9.12.0",
     "react-dom": "^19.2.3",
     "react-hook-form": "^7.68.0",
     "react-resizable-panels": "^3.0.6",
-    "react-router-dom": "^6.30.1",
     "recharts": "2.15.4",
     "sonner": "^2.0.7",
     "tailwind-merge": "^2.6.0",
@@ -70,17 +67,11 @@
     "@types/node": "^22.16.5",
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react-swc": "^3.11.0",
     "autoprefixer": "^10.4.21",
     "eslint": "^9.32.0",
-    "eslint-plugin-react-hooks": "^5.2.0",
-    "eslint-plugin-react-refresh": "^0.4.20",
-    "globals": "^15.15.0",
-    "lovable-tagger": "^1.1.13",
+    "eslint-config-next": "^15.1.6",
     "postcss": "^8.5.6",
     "tailwindcss": "^3.4.17",
-    "typescript": "^5.8.3",
-    "typescript-eslint": "^8.38.0",
-    "vite": "^7.2.7"
+    "typescript": "^5.8.3"
   }
 }
